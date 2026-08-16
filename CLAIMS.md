@@ -17,3 +17,5 @@ correctly NARRACJA/ROADMAP-shaped, which is the expected, honest state for a tem
 | id | statement | class | proof_ref / roadmap_ref | repo_status_ref | verified_at |
 |---|---|---|---|---|---|
 | `clm-00NN` | *(exact claim text)* | *(DOWOD\|GAP\|NARRACJA)* | *(ref, or "—" if NARRACJA)* | *(optional, or "—")* | *(YYYY-MM-DD)* |
+
+| clm-0006 | GAP | `publiccode.yml` (x-k0nsult.manifest.hash / sbom.hash) wskazuje na hash `sbom.json` sprzed regeneracji w tym PR — po merge będzie niezgodny mimo deklaracji `evidence_class: DOWOD`. Generator `gen-publiccode.mjs` nie istnieje w żadnym dostępnym repo (sprawdzone: to repo, k0nsult-tools) — nie da się przeliczyć bez fabrykacji. Wymaga ręcznej naprawy przez kogoś z dostępem do generatora, albo świadomego obniżenia evidence_class do czasu naprawy. | recenzja Fala 4, 2026-08-16 |
