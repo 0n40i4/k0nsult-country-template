@@ -3,7 +3,7 @@
 publiccodeYmlVersion: '0.4'
 name: 'k0nsult-country-template'
 url: 'https://github.com/0n40i4/k0nsult-country-template'
-releaseDate: '2026-07-21'
+releaseDate: '2026-07-22'
 softwareVersion: '1.0.0'
 developmentStatus: 'development'
 softwareType: 'standalone/other'
@@ -37,14 +37,14 @@ x-k0nsult:
   evidence_reason: 'manifest hash + CycloneDX-1.5 SBOM + Apache-2.0 verified'
   manifest:
     path: 'sbom.json'
-    hash: 'sha256:8a6c2b05c2dffcdeeb1cb41c9ba332dd2d70ca17fd7b48950181e5118599989d'
+    hash: 'sha256:057061332801bde021e960423a9ce0446f0c46159e6543559ee50b7af3186cd4'
     hash_alg: 'sha256'
   sbom:
     format: 'CycloneDX-1.5'
     path: 'sbom.json'
     url: 'https://github.com/0n40i4/k0nsult-country-template/blob/master/sbom.json'
-    hash: 'sha256:e91d8a1ca54c793370b4bc481d4258fdaeb4b446791ec56061fc958cf57f5c47'
+    hash: 'sha256:e2b0f1543a3864a0e2989103a058eafa13a9b83a8e2c68891ba13a075afa50d1'
   provenance_chain:
-    - manifest_hash: 'sha256:8a6c2b05c2dffcdeeb1cb41c9ba332dd2d70ca17fd7b48950181e5118599989d'
-      recorded_at: '2026-07-21T16:38:52.616Z'
+    - manifest_hash: 'sha256:057061332801bde021e960423a9ce0446f0c46159e6543559ee50b7af3186cd4'
+      recorded_at: '2026-07-22T13:44:58.146Z'
       prev: null

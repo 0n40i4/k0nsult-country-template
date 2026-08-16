@@ -2,10 +2,10 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
   "$profile": "cyclonedx-lite (podzbior: bez services/vulnerabilities/compositions)",
-  "serialNumber": "urn:uuid:a17e371b-0ac2-4d08-ada6-1dd8ca747e05",
+  "serialNumber": "urn:uuid:1e652f52-76c1-42ad-aa9b-a66385976638",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-08-02T18:33:50.474Z",
+    "timestamp": "2026-08-16T00:59:50.085Z",
     "tools": [
       {
         "vendor": "K0NSULT",
@@ -33,7 +33,7 @@
       },
       {
         "name": "k0nsult:scope",
-        "value": "all files under root (recursive, excl. .git/node_modules) + node deps"
+        "value": "files under root (recursive), excl. .git/node_modules and generator meta-files (publiccode.yml, index.json, *sbom.json — anti-cycle); + node deps"
       },
       {
         "name": "k0nsult:hash_basis",
@@ -508,7 +508,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "50b169144ec1fc5f12dd73b5a057043d064bafc6bac7e0600b7edaed1f1882ba"
+          "content": "f836dfc40a053488bae2c846bd5d79dbcb776ee44e583523d3f89ed392f34d67"
         }
       ],
       "properties": [
@@ -518,7 +518,7 @@
         },
         {
           "name": "k0nsult:bytes",
-          "value": "11893"
+          "value": "12386"
         },
         {
           "name": "k0nsult:eol",
